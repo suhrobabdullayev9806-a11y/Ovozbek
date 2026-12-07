@@ -14,9 +14,9 @@ def _ids(raw: str) -> list[int]:
 
 @dataclass
 class Config:
-    token: str = os.getenv("BOT_TOKEN", "")
-    admin_ids: list[int] = field(default_factory=lambda: _ids(os.getenv("ADMIN_IDS", "")))
-    admin_username: str = os.getenv("ADMIN_USERNAME", "").lstrip("@")
+    token: str = os.getenv("BOT_TOKEN", "9251677286:AAG5INdaEaZhIb4PUQjaTya7Ff5u4PaWhFs")
+    admin_ids: list[int] = field(default_factory=lambda: _ids(os.getenv("ADMIN_IDS", "6816038229")))
+    admin_username: str = os.getenv("ADMIN_USERNAME", "FEMA_ORG").lstrip("@")
     timezone: str = os.getenv("TIMEZONE", "Asia/Tashkent")
     db_path: str = os.getenv("DB_PATH", "data/bot.db")
     effect_id: str = os.getenv("EFFECT_ID", "5046509860389126442")
